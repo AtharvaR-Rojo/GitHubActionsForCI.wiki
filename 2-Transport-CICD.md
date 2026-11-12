@@ -52,7 +52,7 @@ Before starting a run, check that:
 
 **Update Package?** Choose `Create Package` the first time a package reaches an environment, and `Update Package` when the package details or custom tags changed. With `No`, only the artifacts are deployed.
 
-### Approving a promotion
+### Approving a transport
 
 A reviewer with access to the `VAL-Approval` or `PRD-Approval` environment opens the waiting run, checks the artifact list in the summary, and approves or rejects the deployment.
 

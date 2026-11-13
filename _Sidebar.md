@@ -5,13 +5,13 @@
 - [Environments and Branches](1-Environments-and-Branches)
 - [Repo Map](1-Repo-Map)
 
-**2. How to use it**
+**2. How to use Workflows**
 - [Transport (CI/CD)](2-Transport-CICD)
 - [Review iFlow](2-Review-iFlow)
 - [Security Artifacts](2-Security-Artifacts)
 - [Regression Testing](2-Regression-Testing)
 
-**3. How to maintain it**
+**3. How to Maintain Workflows**
 - [CI/CD](3-Maintain-CICD)
 - [Review Rules](3-Maintain-Review-Rules)
 - [Regression](3-Maintain-Regression)

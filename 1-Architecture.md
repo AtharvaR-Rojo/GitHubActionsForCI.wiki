@@ -35,7 +35,7 @@ Every stage also copies the artifact files to the matching branch of the source 
 |---|---|---|
 | **CI/CD workflow** | Entry point for transporting a change | Developers |
 | **Promote Environment** | Deploys artifacts into one environment and updates its branch | CI/CD workflow (once per environment) |
-| **iFlow Review** | Quality gate against the rule catalogue | CI/CD workflow and manual review |
+| **Artifact Review** | Quality gate against the rule catalogue | CI/CD workflow and manual review |
 | **Regression Testing** | Runs the package test cases on Dev | CI/CD workflow and manual runs |
 | **AWS Secret and CI Update** | Stores credentials in AWS and deploys security artifacts to CPI | Developers (separate run) |
 | **Rule catalogue and validator** | The review rules and the engine that applies them | iFlow Review |

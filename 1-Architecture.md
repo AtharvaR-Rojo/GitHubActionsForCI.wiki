@@ -44,7 +44,7 @@ Every stage also copies the artifact files to the matching branch of the source 
 
 | Control | Effect |
 |---|---|
-| Approvals before VAL and PRD | A named reviewer must approve each promotion |
+| Approvals before VAL and PRD | A named reviewer must approve each Workflow Run |
 | Review and regression gates | A failed check stops the run before INT |
 | One run per artifact and environment at a time | Two runs can't deploy the same artifact into the same environment simultaneously |
 | Older-run check at approval | A newer run can't overtake an older run still waiting for approval on the same artifact |

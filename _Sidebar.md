@@ -7,7 +7,7 @@
 
 **2. How to use Workflows**
 - [Transport (CI/CD)](2-Transport-CICD)
-- [Review iFlow](2-Review-iFlow)
+- [Review iFlow/Artifacts](2-Review iFlow/Artifacts)
 - [Security Artifacts](2-Security-Artifacts)
 - [Regression Testing](2-Regression-Testing)
 

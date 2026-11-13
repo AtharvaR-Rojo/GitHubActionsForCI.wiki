@@ -1,7 +1,6 @@
-# SAP CI DevOps Framework
+Welcome to the handover documentation for the SAP Integration Suite (CPI) DevOps framework.
 
-This wiki is the handover documentation for the CI/CD setup of SAP Integration Suite (CPI) artifacts.
-It is built on GitHub Actions and moves integration content from **Dev** to **INT**, **VAL** and **PRD** in a controlled, traceable way.
+This documentation is a complete guide to the framework: the overall architecture, step-by-step guides for developers (transport, review, security artifacts and regression testing), maintenance instructions for the workflows, rules and settings, and quick answers to common questions. It gives you what you need to deliver integration changes safely from Dev to Production, and to keep the framework running and up to date.
 
 ## What the framework does
 

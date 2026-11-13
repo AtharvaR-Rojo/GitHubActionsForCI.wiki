@@ -4,7 +4,7 @@
 
 This page explains how the DevOps framework fits together: what it is made of and how a change travels from the Dev tenant to Production.
 
-## The big picture
+## Workflow Design
 
 ```mermaid
 flowchart LR
